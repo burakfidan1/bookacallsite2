@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Morgan — Professional Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+  <!-- NAV -->
+  <header class="border-b border-gray-100 sticky top-0 bg-white z-10">
+    <div class="max-w-4xl mx-auto px-6 py-4 flex items-center justify-between">
+      <span class="font-bold text-gray-900 text-lg">Alex Morgan</span>
+      <nav class="hidden sm:flex gap-6 text-sm text-gray-500">
+        <a href="#services" class="hover:text-gray-900">Services</a>
+        <a href="#about" class="hover:text-gray-900">About</a>
+        <a href="#contact" class="hover:text-gray-900">Contact</a>
+      </nav>
+      <a href="#contact" class="text-sm font-semibold bg-gray-900 text-white px-4 py-2 rounded-lg hover:bg-gray-700 transition-colors">
+        Book a Call
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6">
+
+    <!-- HERO -->
+    <section class="py-20 sm:py-28 border-b border-gray-100">
+      <p class="text-sm font-medium text-gray-400 uppercase tracking-widest mb-4">Freelance Consultant</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 leading-tight mb-5">
+        I help businesses grow<br class="hidden sm:block" /> their online presence.
+      </h1>
+      <p class="text-gray-500 text-lg max-w-xl mb-8">
+        Strategy, design, and development — everything you need to attract clients and build a brand that lasts.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a href="#contact" class="inline-block bg-gray-900 text-white font-semibold px-6 py-3 rounded-lg hover:bg-gray-700 transition-colors text-center">
+          Book a Free Call
+        </a>
+        <a href="#services" class="inline-block border border-gray-200 text-gray-700 font-medium px-6 py-3 rounded-lg hover:bg-gray-50 transition-colors text-center">
+          See Services
+        </a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-16 border-b border-gray-100">
+      <h2 class="text-2xl font-bold text-gray-900 mb-2">Services</h2>
+      <p class="text-gray-400 text-sm mb-10">What I can do for you.</p>
+
+      <div class="grid sm:grid-cols-3 gap-6">
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <div class="w-9 h-9 bg-gray-200 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-2">Web Design</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Clean, responsive websites built to convert visitors into paying customers.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <div class="w-9 h-9 bg-gray-200 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-2">Growth Strategy</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Data-backed strategies to scale your audience, leads, and revenue.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <div class="w-9 h-9 bg-gray-200 rounded-lg flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z" />
+            </svg>
+          </div>
+          <h3 class="font-semibold text-gray-900 mb-2">Brand & Content</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Clear messaging, copy, and visual identity that builds trust with your audience.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-16 border-b border-gray-100">
+      <div class="sm:flex gap-12 items-start">
+
+        <!-- Photo placeholder -->
+        <div class="shrink-0 w-28 h-28 rounded-2xl bg-gray-100 flex items-center justify-center mb-6 sm:mb-0">
+          <svg class="w-12 h-12 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+          </svg>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-1">About Me</h2>
+          <p class="text-gray-400 text-sm mb-4">8+ years of experience · Based in New York</p>
+          <p class="text-gray-500 text-sm leading-relaxed mb-3">
+            I'm a freelance designer and strategist who helps founders and growing businesses build a strong digital presence. My work sits at the intersection of design, strategy, and technology.
+          </p>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            I've worked with over 50 clients across e-commerce, SaaS, and professional services — delivering results that go beyond aesthetics.
+          </p>
+
+          <div class="flex gap-8 mt-6 pt-6 border-t border-gray-100 text-center">
+            <div>
+              <p class="text-xl font-bold text-gray-900">50+</p>
+              <p class="text-xs text-gray-400 mt-0.5">Projects</p>
+            </div>
+            <div>
+              <p class="text-xl font-bold text-gray-900">98%</p>
+              <p class="text-xs text-gray-400 mt-0.5">Satisfaction</p>
+            </div>
+            <div>
+              <p class="text-xl font-bold text-gray-900">5★</p>
+              <p class="text-xs text-gray-400 mt-0.5">Rating</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING -->
+    <section id="contact" class="py-16">
+      <h2 class="text-2xl font-bold text-gray-900 mb-2">Book a Call</h2>
+      <p class="text-gray-500 text-sm mb-8 max-w-lg">
+        Schedule a free 30-minute call to discuss your project. No sales pitch — just an honest conversation about your goals.
+      </p>
+
+      <!-- Calendly placeholder -->
+      <div class="border border-dashed border-gray-200 rounded-xl bg-gray-50 p-10 text-center">
+        <svg class="w-10 h-10 text-gray-300 mx-auto mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+        <p class="text-sm font-medium text-gray-500 mb-1">Calendly Widget</p>
+        <p class="text-xs text-gray-400 mb-5">Replace this block with your Calendly inline embed script.</p>
+        <!-- Replace the link below with your real Calendly URL -->
+        <a href="https://calendly.com/your-link" target="_blank"
+           class="inline-block bg-gray-900 text-white text-sm font-semibold px-6 py-3 rounded-lg hover:bg-gray-700 transition-colors">
+          Open Booking Page →
+        </a>
+      </div>
+
+      <div class="flex flex-wrap gap-4 mt-6 text-xs text-gray-400">
+        <span>✓ Free, no obligation</span>
+        <span>✓ 30-minute session</span>
+        <span>✓ Cancel anytime</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-gray-100 py-8 px-6">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-gray-400">
+      <span class="font-semibold text-gray-900">Alex Morgan</span>
+      <span>© 2026 · All rights reserved.</span>
+      <div class="flex gap-5">
+        <a href="#" class="hover:text-gray-700">LinkedIn</a>
+        <a href="#" class="hover:text-gray-700">Twitter</a>
+        <a href="#" class="hover:text-gray-700">Email</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
